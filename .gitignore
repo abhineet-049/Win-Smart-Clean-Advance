@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+build/
+dist/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
